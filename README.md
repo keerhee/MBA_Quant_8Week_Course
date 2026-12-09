@@ -3,6 +3,8 @@
 **The highest earners on Wall Street: an 8-week quant course for MBA students.**
 Korean (KO) and English (EN) lecture decks, plus hand-calculation workbooks, a curriculum and answer notes.
 
+**Site:** https://keerhee.github.io/MBA_Quant_8Week_Course/
+
 Eight parts of 50 slides each (400 slides), one part per week, rebuilt from Henry Lee's (Hyunyeol Lee) MBA Quant Special Lecture (102 slides, 8 parts). Each week ends with Claude Code labs: students paste a prompt into the Code tab of the Claude desktop app and check the result.
 
 ## Weekly decks
