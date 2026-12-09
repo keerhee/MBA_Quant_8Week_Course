@@ -1,0 +1,3326 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>������ 8��� ������ ������������ III</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <style>body{max-width:960px;font-family:sans-serif;line-height:1.55;padding:12px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #ccc;padding:4px 6px;vertical-align:top}th{background:#0b2545;color:#fff}</style>
+  <script defer=""
+  src="/usr/share/javascript/katex/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <link rel="stylesheet"
+  href="/usr/share/javascript/katex/katex.min.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">������ 8��� ������ ������������ III</h1>
+</header>
+<h1
+id="월스트리트에서-가장-돈을-많이-버는-사람들-퀀트-8주-과정-iii">월스트리트에서
+가장 돈을 많이 버는 사람들 — 퀀트 8주 과정 (III)</h1>
+<p>원본 특강 102장(8개 Part)을 8주 과정에 맞춰 여덟 부로 다시 묶고,
+부마다 50장으로 늘린 커리큘럼이다. 원본 슬라이드는 모두 쓰고(원본 번호를
+표기했다), 늘어난 장에는 기본 지식, 사례와 에피소드, 기법별 핵심 수식,
+Claude Code 구현을 넣었다.</p>
+<h2 id="설계-원칙">설계 원칙</h2>
+<ul>
+<li>논리 흐름은 “돈이 어디서 나오나 → 팩터 → 추세와 자산배분 →
+차익거래와 이벤트 → 마켓메이킹과 집행 → 베팅으로 본 퀀트의 본질 → AI와
+새 시장 → 커리어” 순서다.</li>
+<li>2~5부는 보유 기간이 긴 전략에서 짧은 전략 순서로 놓았다.</li>
+<li>부마다 앞쪽에 기본 지식 장을 두고, 개념을 쓰기 전에 정의와 이유를
+먼저 보여 준다.</li>
+<li>본편에는 수식과 스토리, 결과만 넣는다. 손계산 과정은 부별
+워크북(별도 덱)으로 넘긴다.</li>
+<li>부마다 46~49장은 Claude Code 구현(데스크톱 앱 Code 탭 기준)이다.
+수강생은 프롬프트를 붙여 넣고 결과를 확인하기만 한다.</li>
+<li>데이터는 yfinance, Kenneth French Data Library, pykrx, 업비트 공개
+API, 공공데이터포털 등 무료 공개 자료만 쓴다.</li>
+<li>원본의 2026년 수치는 원본 출처를 그대로 따른다. 새로 넣는 사례의
+수치는 제작 단계에서 다시 검색해 확인한다.</li>
+</ul>
+<h2 id="주-한눈에-보기">8주 한눈에 보기</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>주차</th>
+<th>부</th>
+<th>핵심 질문</th>
+<th>원본 Part (슬라이드)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1주</td>
+<td>1부. 퀀트 산업과 시장 구조</td>
+<td>누가, 어디서, 어떻게 그렇게 많이 버는가</td>
+<td>I, IV 일부 (1–7, 9–19, 50–51)</td>
+</tr>
+<tr class="even">
+<td>2주</td>
+<td>2부. 팩터 투자: 횡단면 전략</td>
+<td>종목끼리 비교해 어떤 패턴이 반복됐는가</td>
+<td>II (21–25)</td>
+</tr>
+<tr class="odd">
+<td>3주</td>
+<td>3부. 추세추종과 자산배분: 시계열 전략</td>
+<td>자산의 방향과 위험으로 비중을 어떻게 정하는가</td>
+<td>II (26–28)</td>
+</tr>
+<tr class="even">
+<td>4주</td>
+<td>4부. 차익거래와 이벤트 드리븐</td>
+<td>같아야 할 가격의 어긋남에서 어떻게 버는가</td>
+<td>II (29–37)</td>
+</tr>
+<tr class="odd">
+<td>5주</td>
+<td>5부. 마켓메이킹·HFT·주문 집행</td>
+<td>체결 과정 자체에서 어떻게 버는가</td>
+<td>II (38–41), IV (50)</td>
+</tr>
+<tr class="even">
+<td>6주</td>
+<td>6부. 베팅으로 이해하는 퀀트</td>
+<td>엣지를 찾고 얼마를 걸지 정하는 일의 본질은 무엇인가</td>
+<td>VII, VIII, III 일부 (45–46, 72–101)</td>
+</tr>
+<tr class="odd">
+<td>7주</td>
+<td>7부. 퀀트의 미래: AI와 예측시장</td>
+<td>AI와 새 시장이 퀀트의 일을 어떻게 바꾸는가</td>
+<td>V, VI (57–70)</td>
+</tr>
+<tr class="even">
+<td>8주</td>
+<td>8부. 퀀트 커리어: 채용·면접·한국 시장</td>
+<td>누구를 어떻게 뽑고, 한국에서는 왜 길이 좁은가</td>
+<td>III, IV (43–44, 47–48, 51–55)</td>
+</tr>
+</tbody>
+</table>
+<p>원본 2장(55% 동전, 세 마리 말)은 1주차에 질문으로 던지고 6주차에
+답한다.</p>
+<hr />
+<h2 id="부.-퀀트-산업과-시장-구조-1주차">1부. 퀀트 산업과 시장 구조
+(1주차)</h2>
+<p>부제: 퀀트 회사는 어떻게 돈을 버는가, 그리고 그 돈은 시장 어디에서
+나오는가</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>슬라이드 제목</th>
+<th>담을 내용</th>
+<th>원본</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>퀀트 산업과 시장 구조 (표지)</td>
+<td>1부 표지</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>시장은 확률로 볼 때 다르게 보인다</td>
+<td>55% 동전과 세 마리 말 문제를 던지고, 답은 6부에서 공개한다</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>1부는 돈의 흐름을 따라간다</td>
+<td>1부 로드맵</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>A. 기본 지식</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>퀀트는 네 분야가 겹치는 자리에 있다</td>
+<td>파이낸스, 수학, 통계, 컴퓨터의 교집합</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>펀드매니저는 판단하고 퀀트는 검증한다</td>
+<td>판단 기준, 결정 방식, 판단 횟수 비교</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>돈의 주인이 누구냐에 따라 사업 모델이 갈린다</td>
+<td>바이사이드와 셀사이드, 고객 자금 운용과 자기자본 거래의 차이</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>헤지펀드는 운용보수와 성과보수로 번다</td>
+<td>2/20 구조, 하이워터마크, 멀티매니저의 비용 전가(pass-through)
+방식</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>8</td>
+<td>성과는 수익률이 아니라 위험 대비 수익률로 잰다</td>
+<td><span class="math inline">\text{샤프비율} = \dfrac{\text{평균
+수익률} - \text{무위험 수익률}}{\text{변동성}}</span>, 최대낙폭(MDD)
+정의</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>9</td>
+<td>알파는 시장이 설명하지 못하는 수익이다</td>
+<td><span class="math inline">r_i - r_f = \alpha + \beta\,(r_m - r_f) +
+\varepsilon</span>, 알파와 베타를 왜 나눠서 보는가</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>B. 퀀트 헤지펀드</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>메달리온은 30년 동안 한 해만 잃었다</td>
+<td>연도별 수익률, 연평균 39%(수수료 후), 수수료 5/44</td>
+<td>5</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>짐 사이먼스는 암호 해독가 출신 수학자였다</td>
+<td>국방분석연구소, 스토니브룩 수학과, 1978년 창업까지의 에피소드</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>같은 회사의 다른 펀드는 메달리온처럼 벌지 못했다</td>
+<td>RIEF와 메달리온의 2020년 성과 비교. 용량(capacity)이 엣지를
+제한한다</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>대형 퀀트 하우스는 각자 다른 길로 컸다</td>
+<td>D.E. Shaw, Two Sigma, AQR, Man Group의 출신과 전략 지도</td>
+<td>9</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>멀티매니저는 수백 개 팀을 리스크 한도로 묶는다</td>
+<td>밀레니엄, 시타델, 발리아스니의 팟(pod) 구조와 손실 한도</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>헤지펀드 주식 노출의 절반은 퀀트다</td>
+<td>전략별 주식 총노출(GMV), 2026년 퀀트 51%</td>
+<td>11</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>LTCM은 레버리지와 유동성 때문에 무너졌다</td>
+<td>1998년 노벨상 수상자들의 펀드, 25배 레버리지, 연준 주도 구제</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>17</td>
+<td>2007년 8월 퀀트들은 같은 주식을 동시에 팔았다</td>
+<td>퀀트 퀘이크(Quant Quake), Khandani·Lo(2007)의 청산 가설</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>18</td>
+<td>가치 팩터는 2018~2020년에 긴 겨울을 보냈다</td>
+<td>퀀트 펀드 자금 유출, 2022년 반등</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>19</td>
+<td>붕괴 사례는 크라우딩이라는 공통점을 가진다</td>
+<td>엣지, 레버리지, 크라우딩의 관계 정리</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>C. 프랍과 마켓메이커</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>20</td>
+<td>프랍은 고객 돈 없이 자기 돈으로 번다</td>
+<td>헤지펀드와 프랍·마켓메이커 비교, 대표 회사 로고</td>
+<td>9</td>
+</tr>
+<tr class="even">
+<td>21</td>
+<td>2025년 최대 수익은 제인스트리트가 냈다</td>
+<td>제인스트리트, HRT, 시타델증권, XTX 수익 비교</td>
+<td>10</td>
+</tr>
+<tr class="odd">
+<td>22</td>
+<td>제인스트리트의 순트레이딩 수익은 2년 만에 네 배가 됐다</td>
+<td>2023~2026년 1분기 수익, 외부 자본 없음</td>
+<td>6</td>
+</tr>
+<tr class="even">
+<td>23</td>
+<td>제인스트리트 직원 평균 보상은 36억 원이다</td>
+<td>신입부터 파트너까지 1인당 보상, 골드만삭스와 비교</td>
+<td>15</td>
+</tr>
+<tr class="odd">
+<td>24</td>
+<td>제인스트리트는 게임과 확률로 사람을 키운다</td>
+<td>자체 개발 카드게임 Figgie, OCaml 문화, 트레이딩 캠프</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>25</td>
+<td>XTX는 직원 250명으로 한 해 17억 파운드를 벌었다</td>
+<td>2024~2025년 매출과 이익, 창업자 알렉스 게르코</td>
+<td>7</td>
+</tr>
+<tr class="odd">
+<td>26</td>
+<td>XTX는 사람보다 GPU에 더 많이 투자한다</td>
+<td>GPU 2만 5천 개, 650PB 저장장치, 핀란드 데이터센터</td>
+<td>17</td>
+</tr>
+<tr class="even">
+<td>27</td>
+<td>프랍 업계에는 각자의 전문 영역이 있다</td>
+<td>시타델증권, HRT, Virtu, Optiver, SIG의 주력 시장 지도</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>28</td>
+<td>퀀트 인턴 월급은 대기업 연봉을 넘는다</td>
+<td>XTX, SIG, 제인스트리트 인턴 월급</td>
+<td>16</td>
+</tr>
+<tr class="even">
+<td>29</td>
+<td>프랍의 수익은 기술, 규모, 자본 회전에서 나온다</td>
+<td>1인당 이익이 높은 구조적 이유</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>D. 시장 미시구조 기본</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>30</td>
+<td>호가창은 시장의 모든 주문이 모이는 곳이다</td>
+<td>지정가 주문장(LOB), 매수·매도 호가, 스프레드, 호가 깊이</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>31</td>
+<td>지정가 주문은 기다리고 시장가 주문은 즉시 체결된다</td>
+<td>메이커(maker)와 테이커(taker), 수수료 리베이트</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>32</td>
+<td>미국 주식은 수십 곳의 시장에서 동시에 거래된다</td>
+<td>거래소 파편화, 다크풀, Reg NMS와 NBBO</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>33</td>
+<td>미국 주식 거래의 대부분은 알고리즘이 한다</td>
+<td>패시브·퀀트 60%, HFT 52% (2017년 추정)</td>
+<td>12</td>
+</tr>
+<tr class="even">
+<td>34</td>
+<td>골드만삭스 주식 트레이더는 600명에서 2명이 됐다</td>
+<td>2000~2017년 트레이딩 데스크 자동화 에피소드</td>
+<td>12</td>
+</tr>
+<tr class="odd">
+<td>35</td>
+<td>미국 개인 주문은 거래소가 아니라 마켓메이커로 간다</td>
+<td>로빈후드 → 도매 마켓메이커 경로, PFOF, 시타델증권 35%</td>
+<td>13</td>
+</tr>
+<tr class="even">
+<td>36</td>
+<td>게임스톱 사태는 PFOF를 청문회에 세웠다</td>
+<td>2021년 1월 로빈후드 매수 제한과 미 하원 청문회</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>37</td>
+<td>기관 주문은 잘게 쪼개져 여러 시장에서 체결된다</td>
+<td>VWAP·TWAP 분할, 다크풀, 블록 데스크</td>
+<td>14</td>
+</tr>
+<tr class="even">
+<td>38</td>
+<td>체결 비용은 수수료보다 시장충격이 크다</td>
+<td>스프레드, 시장충격, 기회비용으로 나눈 구현 비용(implementation
+shortfall)</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>39</td>
+<td>HFT는 1밀리초를 줄이려고 산을 뚫었다</td>
+<td>광케이블, 마이크로파, 해저케이블 투자와 속도</td>
+<td>18</td>
+</tr>
+<tr class="even">
+<td>40</td>
+<td>영화 〈허밍버드 프로젝트〉는 실제 광케이블 경쟁을 그렸다</td>
+<td>영화 줄거리와 Spread Networks 실화</td>
+<td>19</td>
+</tr>
+<tr class="odd">
+<td>41</td>
+<td>알고리즘 사고는 몇 분 만에 시장을 흔든다</td>
+<td>2010년 플래시 크래시, 2012년 나이트캐피털 45분 4억 4천만 달러
+손실</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>E. 한국 시장과 비교</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>42</td>
+<td>한국 주문은 증권사로 가고 단순 분할로 집행된다</td>
+<td>미국과 한국의 주문 구조 비교</td>
+<td>50</td>
+</tr>
+<tr class="even">
+<td>43</td>
+<td>한국 퀀트는 은행과 금융지주에서 일한다</td>
+<td>일터와 보상 구조 비교</td>
+<td>51</td>
+</tr>
+<tr class="odd">
+<td>44</td>
+<td>한맥투자증권은 주문 실수 한 번으로 문을 닫았다</td>
+<td>2013년 12월 옵션 주문 사고와 위험관리 교훈</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>45</td>
+<td>한국 시장에는 고유한 제도적 마찰이 있다</td>
+<td>증권거래세, 가격제한폭 ±30%, 공매도 제도</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>F. Claude Code 구현</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>46</td>
+<td>1부 구현에서는 성과 측정과 호가창을 직접 만든다</td>
+<td>데스크톱 앱 Code 탭 사용 순서, 세 실습 소개</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>47</td>
+<td>실습 1: 지수와 퀀트 ETF의 샤프비율과 낙폭을 비교한다</td>
+<td>yfinance로 S&amp;P 500, KOSPI, CTA ETF를 받아 성과표와 차트를 만드는
+프롬프트</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>48</td>
+<td>실습 2: 시장가 주문이 호가를 먹는 과정을 눈으로 본다</td>
+<td>가상 호가창 시뮬레이터 HTML(주문 크기를 바꾸면 체결 가격이
+변한다)</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>49</td>
+<td>실습 3: 주문이 클수록 시장충격이 커진다</td>
+<td>제곱근 법칙 <span class="math inline">\text{충격} \approx
+\sigma\sqrt{\text{주문량}/\text{일 거래량}}</span> 계산기</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>50</td>
+<td>1부 정리: 돈은 정보, 속도, 체결 구조에서 나온다</td>
+<td>세 문장 요약과 토론 질문</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<p>워크북 1: 샤프비율과 알파 손계산, 호가창 체결 가격 계산, PFOF
+가격개선 계산, 성과보수 계산</p>
+<hr />
+<h2 id="부.-팩터-투자-횡단면-전략-2주차">2부. 팩터 투자: 횡단면 전략
+(2주차)</h2>
+<p>부제: 같은 시점의 종목들을 비교해 좋은 것은 사고 나쁜 것은 파는
+방법</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>슬라이드 제목</th>
+<th>담을 내용</th>
+<th>원본</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>팩터 투자 (표지)</td>
+<td>2부 표지</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>2부는 횡단면 전략을, 3부는 시계열 전략을 다룬다</td>
+<td>로드맵</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>A. 기본 지식</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>퀀트 전략은 크게 여덟 묶음으로 나뉜다</td>
+<td>전략 18가지 지도와 묶음별 한 줄 설명</td>
+<td>21</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>횡단면 전략은 종목끼리, 시계열 전략은 과거의 자신과 비교한다</td>
+<td>cross-sectional과 time-series의 차이</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>팩터 성과는 분위 포트폴리오로 확인한다</td>
+<td>정렬, 분위 나누기, 롱숏 포트폴리오 만드는 법</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>백테스트는 과거 데이터로 규칙을 시험하는 일이다</td>
+<td>표본 내·표본 외 구간, 생존 편향, 미래 정보 유출</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>팩터 수익은 위험 보상이거나 행동 편향이다</td>
+<td>위험 기반 설명과 행동재무학 설명</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>8</td>
+<td>효율적 시장에서는 공짜 점심이 오래 남지 않는다</td>
+<td>Fama(1970) 효율적 시장 가설과 이상현상(anomaly)의 뜻</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>9</td>
+<td>CAPM은 기대수익을 베타 하나로 설명한다</td>
+<td><span class="math inline">E[r_i] - r_f = \beta_i\,(E[r_m] -
+r_f)</span></td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>10</td>
+<td>3팩터 모형은 시장 하나로 설명 못 한 수익을 설명했다</td>
+<td><span class="math inline">r_i - r_f = \alpha + \beta\,\text{MKT} +
+s\,\text{SMB} + h\,\text{HML} + \varepsilon</span> (Fama·French
+1993)</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>11</td>
+<td>팩터는 모멘텀과 수익성으로 늘어났다</td>
+<td>Carhart(1997) 4팩터, Fama·French(2015) 5팩터</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>B. 모멘텀</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>지난 1년 오른 주식은 다음 달에도 더 오른다</td>
+<td>Jegadeesh·Titman(1993), 12-1 모멘텀 정의</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>미국은 모멘텀이 뚜렷하고 한국은 다르게 나타난다</td>
+<td>미국 10분위, 한국 5분위 성과 그래프</td>
+<td>22</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>한국 모멘텀 결과는 시장 구조로 해석해야 한다</td>
+<td>개인 비중, 테마 순환, 가격제한폭이 미치는 영향 토론</td>
+<td>22</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>투자자는 좋은 소식에 늦게 반응한다</td>
+<td>과소반응과 처분효과로 본 모멘텀의 행동적 설명</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>모멘텀은 시장이 급반등할 때 크게 무너진다</td>
+<td>2009년 3~5월 모멘텀 붕괴(Daniel·Moskowitz 2016)</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>17</td>
+<td>변동성을 조절하면 모멘텀 붕괴를 줄일 수 있다</td>
+<td>Barroso·Santa-Clara(2015), <span class="math inline">w_t =
+\sigma^{*}/\hat\sigma_t</span></td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>18</td>
+<td>모멘텀은 산업과 잔차에서도 나타난다</td>
+<td>산업 모멘텀, 잔차 모멘텀</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>19</td>
+<td>가치와 모멘텀은 모든 자산군에 있다</td>
+<td>Asness·Moskowitz·Pedersen(2013), 두 팩터의 음의 상관</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>C. 가치와 반전</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>20</td>
+<td>싼 주식은 장기적으로 비싼 주식을 이긴다</td>
+<td>미국·한국 B/M 5분위 성과</td>
+<td>23</td>
+</tr>
+<tr class="even">
+<td>21</td>
+<td>가치를 재는 기준은 계속 바뀌어 왔다</td>
+<td>B/M, E/P, 무형자산을 반영한 가치</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>22</td>
+<td>가치 팩터는 10년 넘게 부진하다가 2022년에 돌아왔다</td>
+<td>성장주 강세기와 금리 상승기의 가치 팩터</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>23</td>
+<td>버핏의 수익도 팩터로 상당 부분 설명된다</td>
+<td>Frazzini·Kabiller·Pedersen(2018) “Buffett’s Alpha”</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>24</td>
+<td>3~5년 동안 많이 내린 주식은 다시 오른다</td>
+<td>장기 반전(De Bondt·Thaler 1985)</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>25</td>
+<td>지난달 많이 내린 주식은 이번 달에 되돌아온다</td>
+<td>단기 반전, 유동성 공급 보상으로 해석</td>
+<td>21</td>
+</tr>
+<tr class="odd">
+<td>26</td>
+<td>한국 밸류업 프로그램은 저PBR 주식을 다시 불렀다</td>
+<td>2024년 밸류업 정책과 저PBR 종목 사례</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>D. 퀄리티, 저위험, 그 밖의 팩터</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>27</td>
+<td>수익성이 높은 기업이 더 높은 수익을 낸다</td>
+<td>Novy-Marx(2013) 총이익 수익성</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>28</td>
+<td>좋은 회사를 적당한 값에 사는 것도 팩터가 된다</td>
+<td>Asness·Frazzini·Pedersen(2019) 퀄리티(QMJ)</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>29</td>
+<td>위험이 낮은 주식이 오히려 위험 대비 수익이 높다</td>
+<td>저위험 이상현상, BAB(Frazzini·Pedersen 2014)</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>30</td>
+<td>소형주 효과는 지금도 있는지 논쟁 중이다</td>
+<td>사이즈 팩터의 성과 변화와 퀄리티 통제 후 결과</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>31</td>
+<td>투자를 많이 하는 기업은 수익이 낮다</td>
+<td>투자 팩터와 발생액 이상현상</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>E. 팩터 포트폴리오 구축</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>32</td>
+<td>팩터 투자는 데이터에서 주문까지 네 단계를 거친다</td>
+<td>특성 → 신호 → 모델 → 포트폴리오 (AQR)</td>
+<td>24</td>
+</tr>
+<tr class="even">
+<td>33</td>
+<td>여러 신호는 하나의 종목 점수로 합친다</td>
+<td>신호별 점수 막대와 합산 점수</td>
+<td>25</td>
+</tr>
+<tr class="odd">
+<td>34</td>
+<td>서로 다른 단위의 신호는 표준화해서 더한다</td>
+<td><span class="math inline">z_i = \dfrac{x_i - \bar x}{s_x}</span>,
+윈저화로 극단값 처리</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>35</td>
+<td>멀티팩터는 섞는 방식과 통합 방식으로 만든다</td>
+<td>팩터 포트폴리오 섞기(mix)와 종목 점수 통합(integrate)의 차이</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>36</td>
+<td>리스크 모델은 공분산을 팩터로 나눠 추정한다</td>
+<td><span class="math inline">\Sigma = B F B^{\top} + D</span>, 팩터
+노출·팩터 공분산·고유 위험</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>37</td>
+<td>최적화는 기대수익과 위험 사이의 균형점을 찾는다</td>
+<td><span class="math inline">\max_w\; w^{\top}\mu -
+\tfrac{\lambda}{2}\,w^{\top}\Sigma w</span>, 제약 조건</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>38</td>
+<td>거래비용은 백테스트 수익을 크게 깎는다</td>
+<td>회전율, 비용 차감 후 성과</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>39</td>
+<td>발표된 팩터가 수백 개라 기준을 높여야 한다</td>
+<td>팩터 동물원, Harvey·Liu·Zhu(2016)의 t &gt; 3 기준</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>40</td>
+<td>많이 시험할수록 좋은 백테스트는 운일 가능성이 크다</td>
+<td>백테스트 과적합, 수축 샤프비율(DSR) 개념</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>41</td>
+<td>논문으로 발표된 팩터는 수익이 줄어든다</td>
+<td>McLean·Pontiff(2016) 발표 후 수익 감소</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>F. 실전과 사례</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>42</td>
+<td>스마트베타 ETF로 개인도 팩터에 투자한다</td>
+<td>가치·모멘텀·퀄리티·저변동성 ETF의 구성 방식</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>43</td>
+<td>AQR은 가치의 겨울을 버티고 살아났다</td>
+<td>2018~2020년 손실과 자금 유출, 이후 회복</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>44</td>
+<td>같은 팩터에 돈이 몰리면 수익이 줄어든다</td>
+<td>팩터 크라우딩과 전략 용량</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>45</td>
+<td>한국에서 팩터 롱숏은 공매도와 유동성에 막힌다</td>
+<td>롱온리 팩터 운용의 현실</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>G. Claude Code 구현</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>46</td>
+<td>2부 구현에서는 팩터를 재현하고 분해한다</td>
+<td>세 실습 소개, 데이터 출처</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>47</td>
+<td>실습 1: 모멘텀과 가치의 분위 성과를 재현한다</td>
+<td>Kenneth French 데이터를 받아 원본 22·23장 그래프를 다시 그리는
+프롬프트</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>48</td>
+<td>실습 2: 펀드 수익을 팩터로 분해해 알파를 찾는다</td>
+<td>스마트베타 ETF 수익을 5팩터에 회귀하는 프롬프트</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>49</td>
+<td>실습 3: 한국 주식 멀티팩터 점수판을 만든다</td>
+<td>pykrx로 가치·모멘텀·저변동성 점수를 내는 HTML 대시보드</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>50</td>
+<td>2부 정리: 패턴은 검증과 비용을 통과해야 전략이 된다</td>
+<td>세 문장 요약과 토론 질문</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<p>워크북 2: CAPM 기대수익, 분위 포트폴리오 수익, 팩터 회귀 결과 읽기,
+z-점수 결합, 회전율과 비용 차감</p>
+<hr />
+<h2 id="부.-추세추종과-자산배분-시계열-전략-3주차">3부. 추세추종과
+자산배분: 시계열 전략 (3주차)</h2>
+<p>부제: 자산의 방향과 위험을 보고 비중을 정하는 방법</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>슬라이드 제목</th>
+<th>담을 내용</th>
+<th>원본</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>추세추종과 자산배분 (표지)</td>
+<td>3부 표지</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>3부는 종목이 아니라 자산군의 방향과 위험을 본다</td>
+<td>로드맵</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>A. 기본 지식</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>추세추종은 선물시장에서 이뤄진다</td>
+<td>선물 계약, 만기, 주가지수·금리·통화·원자재 선물</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>선물은 증거금만 내고 큰 금액을 거래한다</td>
+<td>증거금, 일일 정산, 레버리지</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>선물을 계속 보유하려면 만기마다 갈아타야 한다</td>
+<td>롤오버, 콘탱고와 백워데이션, 롤 수익</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>변동성은 최근 수익에 더 큰 가중치를 두고 추정한다</td>
+<td>EWMA <span class="math inline">\hat\sigma_t^{2} =
+\lambda\,\hat\sigma_{t-1}^{2} + (1-\lambda)\,r_t^{2}</span></td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>변동성 타깃은 위험이 클 때 비중을 줄인다</td>
+<td><span class="math inline">w_t = \sigma^{*}/\hat\sigma_t</span>,
+레버리지 상한</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>8</td>
+<td>상관이 낮은 자산을 섞으면 위험이 줄어든다</td>
+<td>분산효과와 포트폴리오 변동성</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>9</td>
+<td>자산군마다 받는 위험 보상이 다르다</td>
+<td>주식, 채권, 원자재, 통화의 위험 프리미엄</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>B. 추세추종과 CTA</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>시계열 모멘텀은 자기 과거 수익의 부호를 따른다</td>
+<td>Moskowitz·Ooi·Pedersen(2012), <span
+class="math inline">\text{포지션}_t = \text{sign}(r_{t-12,t})\cdot
+\sigma^{*}/\hat\sigma_t</span></td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>이동평균 교차와 돌파도 추세 신호다</td>
+<td>이동평균 교차, 채널 돌파(breakout) 신호</td>
+<td>21</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>CTA 지수는 위기 때 오히려 벌었다</td>
+<td>Barclay CTA Index 연도별 수익률</td>
+<td>26</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>2008년과 2022년은 CTA의 해였다</td>
+<td>위기 알파(crisis alpha), 주식·채권 동반 하락기 성과</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>추세추종은 100년 넘게 통했다</td>
+<td>Hurst·Ooi·Pedersen(2017) 1880년 이후 증거</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>추세추종의 손익은 옵션 스트래들과 닮았다</td>
+<td>Fung·Hsieh(2001), 큰 움직임에서 버는 구조</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>CTA는 2012~2018년에 긴 부진을 겪었다</td>
+<td>추세 없는 시장과 낮은 금리의 영향</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>17</td>
+<td>CTA ETF로 개인도 추세추종에 투자한다</td>
+<td>CTA ETF 5종 누적 수익과 최대 낙폭</td>
+<td>27</td>
+</tr>
+<tr class="even">
+<td>18</td>
+<td>CTA ETF는 운용 방식이 서로 다르다</td>
+<td>ETF 10종의 운용 방식, 규모, 보수</td>
+<td>28</td>
+</tr>
+<tr class="odd">
+<td>19</td>
+<td>복제형 ETF는 헤지펀드 포지션을 따라 한다</td>
+<td>DBMF 복제 방식과 직접 운용 방식 비교</td>
+<td>28</td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>터틀 트레이더는 추세추종을 가르칠 수 있음을 보였다</td>
+<td>1983년 리처드 데니스와 빌 에크하트의 실험</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>21</td>
+<td>대형 CTA는 과학자들이 만든 회사다</td>
+<td>데이비드 하딩의 윈턴, Man AHL의 출발</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>C. 자산배분 퀀트</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>22</td>
+<td>60/40 포트폴리오는 위험의 대부분이 주식에서 나온다</td>
+<td>금액 비중과 위험 비중의 차이</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>23</td>
+<td>평균-분산 자산배분은 추정오차에 민감하다</td>
+<td>기대수익을 조금만 바꿔도 비중이 크게 바뀌는 문제</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>24</td>
+<td>리스크 패리티는 위험을 똑같이 나눈다</td>
+<td><span class="math inline">w_i\,(\Sigma w)_i =
+\tfrac{1}{N}\,w^{\top}\Sigma w</span></td>
+<td>21</td>
+</tr>
+<tr class="even">
+<td>25</td>
+<td>브리지워터 올웨더는 경제 환경별로 위험을 나눴다</td>
+<td>성장·물가 네 국면과 올웨더 구성</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>26</td>
+<td>리스크 패리티는 2022년에 크게 잃었다</td>
+<td>채권 레버리지와 주식·채권 동반 하락</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>27</td>
+<td>위험기여도로 포트폴리오를 진단한다</td>
+<td><span class="math inline">RC_i = w_i\,\dfrac{(\Sigma
+w)_i}{\sqrt{w^{\top}\Sigma w}}</span></td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>28</td>
+<td>계층적 위험 배분은 공분산 역행렬 없이 비중을 정한다</td>
+<td>López de Prado(2016) HRP의 트리 군집과 재귀 분할</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>29</td>
+<td>블랙-리터만은 시장 균형에 내 견해를 섞는다</td>
+<td>균형 수익률, 견해 행렬, 사후 기대수익</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>30</td>
+<td>국부펀드는 팩터 관점으로 운용을 점검했다</td>
+<td>2009년 노르웨이 국부펀드 액티브 운용 보고서</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>31</td>
+<td>연기금은 총포트폴리오 관점으로 옮겨 가고 있다</td>
+<td>기준 포트폴리오와 총포트폴리오 접근(TPA)</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>32</td>
+<td>리밸런싱 규칙도 수익을 바꾼다</td>
+<td>달력 리밸런싱과 허용 범위 리밸런싱</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>33</td>
+<td>꼬리 위험 헤지는 평소 비용을 내고 위기에 보상받는다</td>
+<td>풋옵션 헤지와 추세추종을 대안으로 비교</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>D. 캐리와 매크로</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>34</td>
+<td>캐리는 가격이 그대로일 때 얻는 수익이다</td>
+<td>Koijen 외(2018), <span class="math inline">\text{캐리} = \dfrac{S -
+F}{F}</span></td>
+<td>21</td>
+</tr>
+<tr class="odd">
+<td>35</td>
+<td>통화 캐리는 금리가 높은 통화를 사고 낮은 통화를 판다</td>
+<td>금리차와 환율</td>
+<td>21</td>
+</tr>
+<tr class="even">
+<td>36</td>
+<td>캐리 트레이드는 평소 조금 벌고 위기에 크게 잃는다</td>
+<td>2008년과 2024년 8월 엔 캐리 청산</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>37</td>
+<td>채권은 시간이 지나면 금리곡선을 따라 내려온다</td>
+<td>채권 캐리와 롤다운</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>38</td>
+<td>원자재 캐리는 선물 기간구조에서 나온다</td>
+<td>백워데이션 원자재 매수, 콘탱고 원자재 매도</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>39</td>
+<td>레짐 스위칭은 시장 상태에 따라 전략을 바꾼다</td>
+<td>은닉 마르코프 모형으로 상승장·하락장 구분</td>
+<td>21</td>
+</tr>
+<tr class="even">
+<td>40</td>
+<td>매크로 국면은 성장과 물가로 나눈다</td>
+<td>네 국면별 자산 성과</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>41</td>
+<td>체계적 매크로 펀드는 규칙으로 국가와 자산을 고른다</td>
+<td>싱가포르 퀀트엣지 사례</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>E. 시계열 전략의 위험</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>42</td>
+<td>레버리지를 쓰는 전략은 낙폭 관리가 먼저다</td>
+<td>낙폭 한도와 비중 축소 규칙</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>43</td>
+<td>변동성 타깃 펀드는 급락장에서 함께 판다</td>
+<td>변동성 상승 → 비중 축소 → 추가 하락의 순환</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>44</td>
+<td>추세추종 자금이 커지면 신호가 둔해진다</td>
+<td>크라우딩과 전략 용량</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>45</td>
+<td>시계열 전략의 위험은 세 가지로 정리된다</td>
+<td>추세 부재, 급반전, 상관 붕괴</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>F. Claude Code 구현</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>46</td>
+<td>3부 구현에서는 추세추종과 자산배분을 비교한다</td>
+<td>세 실습 소개</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>47</td>
+<td>실습 1: 시계열 모멘텀에 변동성 타깃을 붙인다</td>
+<td>주식·채권·원자재 ETF로 백테스트하고 CTA ETF와 비교</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>48</td>
+<td>실습 2: 60/40, 리스크 패리티, HRP를 비교한다</td>
+<td>같은 자산으로 세 방식의 비중과 성과, 위험기여도 비교</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>49</td>
+<td>실습 3: 추세와 캐리를 한 화면에서 보는 대시보드를 만든다</td>
+<td>자산별 추세 신호와 캐리를 표시하는 HTML</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>50</td>
+<td>3부 정리: 방향은 추세로, 크기는 위험으로 정한다</td>
+<td>세 문장 요약과 토론 질문</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<p>워크북 3: EWMA 변동성과 변동성 타깃 비중, 롤 수익 계산, 두 자산
+리스크 패리티 비중, 위험기여도 분해, 통화 캐리 손익</p>
+<hr />
+<h2 id="부.-차익거래와-이벤트-드리븐-4주차">4부. 차익거래와 이벤트
+드리븐 (4주차)</h2>
+<p>부제: 같아야 할 가격의 어긋남과 예정된 수급에서 수익을 내는 방법</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>슬라이드 제목</th>
+<th>담을 내용</th>
+<th>원본</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>차익거래와 이벤트 드리븐 (표지)</td>
+<td>4부 표지</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>4부는 가격이 어긋나는 순간을 다룬다</td>
+<td>로드맵</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>A. 기본 지식</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>차익거래에는 무위험형과 통계형이 있다</td>
+<td>순수 차익거래와 통계적 차익거래의 차이</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>차익거래에는 자본과 시간이라는 한계가 있다</td>
+<td>일물일가 법칙, Shleifer·Vishny(1997) 차익거래의 한계</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>두 가격이 함께 움직이려면 공적분 관계가 필요하다</td>
+<td>정상성, 상관과 공적분의 차이</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>공매도에는 주식 대차와 차입 비용이 든다</td>
+<td>대차, 리콜 위험, 공매도 비용</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>옵션은 권리를 사고파는 계약이다</td>
+<td>콜, 풋, 행사가격, 만기</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>8</td>
+<td>그릭스는 옵션 가격의 민감도다</td>
+<td>델타, 감마, 베가, 세타 정의</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>9</td>
+<td>블랙-숄즈 공식은 옵션 가격을 다섯 변수로 정한다</td>
+<td><span class="math inline">C = S\,N(d_1) - K e^{-rT}
+N(d_2)</span></td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>10</td>
+<td>내재변동성은 시장 가격에 숨은 변동성이다</td>
+<td>내재변동성의 정의와 변동성 스마일</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>B. 페어 트레이딩과 통계적 차익거래</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>페어 트레이딩은 함께 움직이던 두 주식의 간격에 건다</td>
+<td>Gatev·Goetzmann·Rouwenhorst(2006) 거리 방식</td>
+<td>21</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>공적분 방식은 헤지 비율을 회귀로 구한다</td>
+<td><span class="math inline">s_t = y_t - \beta x_t</span>,
+Engle·Granger 검정</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>간격이 2σ를 넘으면 진입하고 평균에서 청산한다</td>
+<td>진입, 청산, 손절 규칙과 예시 차트</td>
+<td>29</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>헤지 비율이 변하면 칼만 필터로 따라간다</td>
+<td>시간에 따라 변하는 <span class="math inline">\beta_t</span>
+추적</td>
+<td>29</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>로열더치와 셸의 가격 차이는 수년간 줄지 않았다</td>
+<td>쌍둥이 주식 사례(Froot·Dabora 1999)와 차익거래의 한계</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>통계적 차익거래는 수백 종목의 잔차에 건다</td>
+<td>Avellaneda·Lee(2010) 주성분 잔차 전략</td>
+<td>21</td>
+</tr>
+<tr class="odd">
+<td>17</td>
+<td>간격이 돌아오는 속도는 반감기로 잰다</td>
+<td>OU 과정 <span class="math inline">ds_t = \theta(\mu - s_t)\,dt +
+\sigma\,dW_t</span>, 반감기 <span class="math inline">\ln
+2/\theta</span></td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>18</td>
+<td>2007년 퀀트 퀘이크는 통계적 차익거래의 위기였다</td>
+<td>동시 청산이 간격을 더 벌린 과정</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>19</td>
+<td>김치 프리미엄은 자본 통제가 만든 차익이다</td>
+<td>국내외 비트코인 가격 차이와 송금 제약</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>C. 현선물 차익거래</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>20</td>
+<td>선물 이론가는 현물에 이자를 더한 값이다</td>
+<td><span class="math inline">F = S\,(1+r)^{T}</span>, 베이시스 정의,
+매수·매도 차익거래</td>
+<td>30</td>
+</tr>
+<tr class="even">
+<td>21</td>
+<td>삼성전자 선물 베이시스는 장중 수초 단위로 움직인다</td>
+<td>실제 시장 베이시스 화면</td>
+<td>30</td>
+</tr>
+<tr class="odd">
+<td>22</td>
+<td>베이시스가 클 때 사고 줄어들면 판다</td>
+<td>진입 +1,000원, 청산 0원 예시 결과</td>
+<td>31</td>
+</tr>
+<tr class="even">
+<td>23</td>
+<td>거래세 0.20%가 개인의 차익거래를 막는다</td>
+<td>스프레드, 시장충격, 증권거래세</td>
+<td>32</td>
+</tr>
+<tr class="odd">
+<td>24</td>
+<td>거래세 면제 기관만 작은 베이시스를 노릴 수 있다</td>
+<td>우정사업본부, 기금, 시장조성자, ETF 면세 조건</td>
+<td>32</td>
+</tr>
+<tr class="even">
+<td>25</td>
+<td>2010년 옵션 쇼크는 장 마감 차익 물량에서 시작됐다</td>
+<td>11·11 옵션 쇼크, 도이치증권의 동시호가 대량 매도</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>26</td>
+<td>선물·옵션 만기일에는 차익 물량이 한꺼번에 풀린다</td>
+<td>동시 만기일(네 마녀의 날)과 프로그램 매매</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>D. 이벤트 드리븐</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>27</td>
+<td>이벤트 드리븐은 예정된 수급을 노린다</td>
+<td>합병, 지수 편입, 스핀오프, 리밸런싱, 보호예수 해제</td>
+<td>21</td>
+</tr>
+<tr class="even">
+<td>28</td>
+<td>합병 차익거래는 풋옵션을 판 것과 비슷하다</td>
+<td>딜 스프레드, 무산 위험, Mitchell·Pulvino(2001)</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>29</td>
+<td>합병이 무산되면 스프레드가 한 번에 터진다</td>
+<td>2016년 화이자·앨러간 합병 무산 사례</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>30</td>
+<td>대표지수 편입 효과는 알려지면서 줄어들었다</td>
+<td>S&amp;P 500 편입 효과의 감소</td>
+<td>33</td>
+</tr>
+<tr class="odd">
+<td>31</td>
+<td>테마 ETF 편입은 대표지수 편입보다 초과수익이 크다</td>
+<td>국내 ETF 지수 309개, 편입·편출 8만 3천 건 분석</td>
+<td>33</td>
+</tr>
+<tr class="even">
+<td>32</td>
+<td>매매 충격이 클수록 초과수익도 커진다</td>
+<td><span class="math inline">\text{매매 충격} = \dfrac{\text{ETF
+순자산} \times \text{ETF 내 비중}}{\text{종목 시가총액}}</span></td>
+<td>33</td>
+</tr>
+<tr class="odd">
+<td>33</td>
+<td>원자력 테마 ETF 세 곳이 같은 날 리밸런싱했다</td>
+<td>2026년 6월 원자력 5종목 수익률</td>
+<td>34</td>
+</tr>
+<tr class="even">
+<td>34</td>
+<td>레버리지 ETF는 오른 날 사고 내린 날 판다</td>
+<td>목표 베타 2 유지를 위한 종가 선물 매매</td>
+<td>35</td>
+</tr>
+<tr class="odd">
+<td>35</td>
+<td>2018년 볼마게돈은 리밸런싱이 시장을 덮친 사건이다</td>
+<td>XIV 청산과 VIX 선물 리밸런싱 물량</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>36</td>
+<td>보호예수가 풀리는 날에는 주가가 약하다</td>
+<td>공모주 보호예수 해제 효과(Field·Hanka 2001)</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>E. 옵션 차익거래와 변동성</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>37</td>
+<td>같은 만기의 콜과 풋 사이에는 반드시 지켜지는 관계가 있다</td>
+<td><span class="math inline">S + P = C + Ke^{-rT}</span>, 풋-콜
+패러티</td>
+<td>36</td>
+</tr>
+<tr class="odd">
+<td>38</td>
+<td>패러티가 깨지면 컨버전이나 리버설로 번다</td>
+<td>두 가지 시장 가격 예시와 판단 기준</td>
+<td>37</td>
+</tr>
+<tr class="even">
+<td>39</td>
+<td>비용 때문에 가격은 무차익 구간 안에서 움직인다</td>
+<td>스프레드, 수수료, 차입 비용이 만드는 구간</td>
+<td>37</td>
+</tr>
+<tr class="odd">
+<td>40</td>
+<td>변동성 차익거래는 내재변동성과 실현변동성의 차이에 건다</td>
+<td>변동성 차익거래의 구조</td>
+<td>21</td>
+</tr>
+<tr class="even">
+<td>41</td>
+<td>델타 헤지한 옵션의 손익은 두 변동성의 차이로 정해진다</td>
+<td><span class="math inline">\text{손익} \approx \tfrac{1}{2}\,\Gamma
+S^{2}\,(\sigma_{\text{실현}}^{2} - \sigma_{\text{내재}}^{2})\,\Delta
+t</span></td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>42</td>
+<td>내재변동성은 평균적으로 실현변동성보다 높다</td>
+<td>변동성 위험 프리미엄과 VIX</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>43</td>
+<td>옵션 매도는 꾸준히 벌다가 한 번에 무너질 수 있다</td>
+<td>2018년 OptionSellers.com 천연가스 옵션 손실 사례</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>44</td>
+<td>옵션을 조합하면 원하는 손익 구조를 만들 수 있다</td>
+<td>스트래들, 커버드콜, 칼라</td>
+<td>21</td>
+</tr>
+<tr class="even">
+<td>45</td>
+<td>지수 변동성과 개별 종목 변동성의 차이도 거래된다</td>
+<td>분산 거래(dispersion)와 상관 거래</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>F. Claude Code 구현</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>46</td>
+<td>4부 구현에서는 차익과 이벤트를 데이터로 찾는다</td>
+<td>세 실습 소개</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>47</td>
+<td>실습 1: 한국 주식에서 공적분 페어를 찾아 백테스트한다</td>
+<td>pykrx 데이터, 공적분 검정, z-점수 진입·청산</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>48</td>
+<td>실습 2: 풋-콜 패러티 괴리를 찾는 스캐너를 만든다</td>
+<td>yfinance 옵션 체인으로 미국 옵션 괴리 계산</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>49</td>
+<td>실습 3: 코스피200 정기변경 이벤트 스터디를 한다</td>
+<td>편입·편출 종목의 공시일부터 효력일까지 초과수익 측정</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>50</td>
+<td>4부 정리: 차익은 비용과 한계를 넘어야 수익이 된다</td>
+<td>세 문장 요약과 토론 질문</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<p>워크북 4: 베이시스 차익 손익, 페어 z-점수와 반감기, 컨버전·리버설
+현금흐름, 합병 스프레드 기댓값, 레버리지 ETF 리밸런싱 물량</p>
+<hr />
+<h2 id="부.-마켓메이킹hft주문-집행-5주차">5부. 마켓메이킹·HFT·주문 집행
+(5주차)</h2>
+<p>부제: 체결 과정 그 자체에서 수익을 내는 방법</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>슬라이드 제목</th>
+<th>담을 내용</th>
+<th>원본</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>마켓메이킹·HFT·주문 집행 (표지)</td>
+<td>5부 표지</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>5부는 1부의 체결 구조를 수익의 관점에서 다시 본다</td>
+<td>로드맵</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>A. 기본 지식: 시장 미시구조</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>가격은 호가창에서 주문이 만나며 정해진다</td>
+<td>1부 30~31장 요약: 호가, 스프레드, 메이커와 테이커</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>스프레드는 세 가지 비용을 보상한다</td>
+<td>주문 처리 비용, 재고 비용, 역선택 비용</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>유동성은 스프레드와 깊이로 잰다</td>
+<td>호가 스프레드, 유효 스프레드, 호가 깊이</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>정보를 가진 주문은 가격을 움직인다</td>
+<td>Kyle(1985), <span class="math inline">\Delta p = \lambda \times
+\text{순주문량}</span></td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>정보 거래가 많은 종목은 스프레드가 넓다</td>
+<td>정보거래 확률(PIN)의 개념</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>8</td>
+<td>매수·매도 주문의 불균형은 다음 가격 변화를 예고한다</td>
+<td>주문 흐름 불균형(OFI), Cont·Kukanov·Stoikov(2014)</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>9</td>
+<td>시장 미시구조 연구는 체결 데이터로 한다</td>
+<td>틱 데이터, 호가 데이터, 타임스탬프의 의미</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>B. 마켓메이킹</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>마켓메이커는 사는 값과 파는 값의 차이를 번다</td>
+<td>호가와 스프레드 2 예시</td>
+<td>38</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>마켓메이커의 하루 손익은 세 부분으로 나뉜다</td>
+<td>스프레드 수익, 역선택 손실, 재고 손익</td>
+<td>39</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>마켓메이커의 손실은 역선택과 재고에서 온다</td>
+<td>두 손실과 피하는 방법</td>
+<td>40</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>정보를 가진 상대가 많을수록 스프레드가 넓어진다</td>
+<td>Glosten·Milgrom(1985) 직관</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>재고가 쌓이면 호가를 한쪽으로 기울인다</td>
+<td>Avellaneda·Stoikov(2008) 예약가격 <span class="math inline">r = s -
+q\,\gamma\,\sigma^{2}(T-t)</span></td>
+<td>40</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>재고 한도를 넘으면 헤지하거나 정리한다</td>
+<td>선물·상관 종목 헤지와 강제 정리 규칙</td>
+<td>40</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>거래소는 호가를 내는 쪽에 리베이트를 준다</td>
+<td>메이커-테이커 수수료 구조</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>17</td>
+<td>옵션 마켓메이커는 변동성에 호가를 낸다</td>
+<td>델타 헤지와 변동성 호가</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>18</td>
+<td>ETF 마켓메이커는 설정과 환매로 괴리를 메운다</td>
+<td>지정참가회사(AP)의 차익 구조</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>19</td>
+<td>2020년 3월 채권 ETF는 순자산가치보다 크게 싸게 거래됐다</td>
+<td>채권 ETF 괴리 사례와 마켓메이커의 한계</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>한국은 유동성공급자 제도로 호가를 채운다</td>
+<td>ETF·ELW 유동성공급자(LP)와 시장조성자 제도</td>
+<td>32</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>C. HFT와 속도 경쟁</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>21</td>
+<td>오래된 호가는 가장 빠른 사람이 먼저 가져간다</td>
+<td>오래된 호가의 위험과 속도 경쟁</td>
+<td>41</td>
+</tr>
+<tr class="odd">
+<td>22</td>
+<td>HFT 서버는 거래소 바로 옆에 있다</td>
+<td>코로케이션과 거래소 직접 데이터 피드</td>
+<td>18</td>
+</tr>
+<tr class="even">
+<td>23</td>
+<td>시장 사이의 가격 차이를 먼저 잡는 것이 지연 차익이다</td>
+<td>지연(latency) 차익거래 구조</td>
+<td>18</td>
+</tr>
+<tr class="odd">
+<td>24</td>
+<td>속도 경쟁은 사회적으로 낭비라는 주장이 있다</td>
+<td>Budish·Cramton·Shim(2015), 빈번한 배치 경매 제안</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>25</td>
+<td>IEX는 350마이크로초의 지연 장치로 속도 경쟁에 맞섰다</td>
+<td>『플래시 보이스』와 IEX 스피드 범프</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>26</td>
+<td>속도 경쟁은 소프트웨어에서 하드웨어로 옮겨 갔다</td>
+<td>FPGA와 전용 칩</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>27</td>
+<td>플래시 크래시는 유동성이 순식간에 사라진 사건이다</td>
+<td>2010년 5월 6일 CFTC·SEC 보고서 요약</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>28</td>
+<td>체결할 생각 없는 주문으로 시장을 속이면 범죄다</td>
+<td>스푸핑과 레이어링, 나빈더 사라오 사례</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>29</td>
+<td>HFT가 유동성을 늘리는지는 연구마다 답이 다르다</td>
+<td>Hendershott 외(2011), Menkveld(2013)</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>30</td>
+<td>거래소는 주문 남발을 규칙으로 막는다</td>
+<td>주문 대비 체결 비율 규제, 최소 호가 유지 시간</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>31</td>
+<td>크립토 시장은 24시간 열린 HFT의 실험장이다</td>
+<td>거래소 간 가격 차이와 마켓메이킹</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>D. 주문 집행</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>32</td>
+<td>기관 주문은 잘게 쪼개져 여러 시장에서 체결된다</td>
+<td>1부 37장 요약: VWAP, TWAP, 다크풀, 블록 데스크</td>
+<td>14</td>
+</tr>
+<tr class="odd">
+<td>33</td>
+<td>집행 알고리즘은 목표에 따라 종류가 나뉜다</td>
+<td>VWAP, TWAP, 거래량 비율(POV), 구현 비용 최소화</td>
+<td>21</td>
+</tr>
+<tr class="even">
+<td>34</td>
+<td>구현 비용은 결정 가격과 실제 체결 가격의 차이다</td>
+<td>Perold(1988) 구현 비용의 정의와 분해</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>35</td>
+<td>빨리 팔면 충격이 크고 천천히 팔면 가격 위험이 크다</td>
+<td>Almgren·Chriss(2000), <span class="math inline">\min\;
+E[\text{비용}] + \lambda\,\text{Var}[\text{비용}]</span></td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>36</td>
+<td>시장충격은 주문 크기의 제곱근에 비례한다</td>
+<td><span class="math inline">\text{충격} \approx
+\sigma\sqrt{\text{주문량}/\text{일 거래량}}</span></td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>37</td>
+<td>거래비용 분석(TCA)으로 집행 품질을 평가한다</td>
+<td>벤치마크 대비 체결 성과 측정</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>38</td>
+<td>스마트 주문 라우팅은 가장 좋은 시장을 찾아 보낸다</td>
+<td>시장별 가격, 수수료, 체결 확률 비교</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>39</td>
+<td>큰 물량은 다크풀과 블록 거래로 조용히 처리한다</td>
+<td>다크풀의 장점과 정보 유출 위험</td>
+<td>14</td>
+</tr>
+<tr class="even">
+<td>40</td>
+<td>한국 기관 주문은 여전히 단순 분할로 집행된다</td>
+<td>미국과 한국의 집행 방식 비교</td>
+<td>50</td>
+</tr>
+<tr class="odd">
+<td>41</td>
+<td>장 마감 동시호가에는 하루 거래가 몰린다</td>
+<td>종가 매매 비중 증가와 패시브 자금</td>
+<td>35</td>
+</tr>
+<tr class="even">
+<td>42</td>
+<td>체결 시스템 오류는 시장 전체의 사고가 된다</td>
+<td>2012년 페이스북 상장일 나스닥 체결 오류, 2016년 파운드 플래시
+크래시</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>E. 사업 모델과 정리</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>43</td>
+<td>체결 과정은 월가에서 가장 큰 수익원이 됐다</td>
+<td>1부의 회사별 수익과 5부의 방법을 연결</td>
+<td>10</td>
+</tr>
+<tr class="odd">
+<td>44</td>
+<td>마켓메이커마다 강한 시장이 다르다</td>
+<td>시타델증권, 제인스트리트, Optiver, Virtu의 주력 비교</td>
+<td>9</td>
+</tr>
+<tr class="even">
+<td>45</td>
+<td>마켓메이킹은 확률, 속도, 위험관리의 결합이다</td>
+<td>세 역량과 8부 채용 면접의 연결</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>F. Claude Code 구현</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>46</td>
+<td>5부 구현에서는 호가와 집행을 시뮬레이션한다</td>
+<td>세 실습 소개</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>47</td>
+<td>실습 1: 정보 거래자와 싸우는 마켓메이커를 시뮬레이션한다</td>
+<td>Avellaneda·Stoikov 호가 + 역선택 거래자가 있는 HTML 시뮬레이터</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>48</td>
+<td>실습 2: 주문 흐름 불균형으로 다음 가격 변화를 본다</td>
+<td>업비트 공개 API 호가 데이터로 OFI와 단기 수익 관계 분석</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>49</td>
+<td>실습 3: 큰 주문의 최적 집행 일정을 계산한다</td>
+<td>Almgren·Chriss 집행 일정 계산기 HTML</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>50</td>
+<td>5부 정리: 체결 과정에서 버는 돈은 정보와 속도의 대가다</td>
+<td>세 문장 요약과 토론 질문</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<p>워크북 5: Kyle λ 가격 변화, 마켓메이커 하루 손익, 예약가격과 호가
+계산, 구현 비용 분해, 제곱근 시장충격</p>
+<hr />
+<h2 id="부.-베팅으로-이해하는-퀀트-6주차">6부. 베팅으로 이해하는 퀀트
+(6주차)</h2>
+<p>부제: 엣지를 찾고, 얼마를 걸지 정하는 일</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>슬라이드 제목</th>
+<th>담을 내용</th>
+<th>원본</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>베팅으로 이해하는 퀀트 (표지)</td>
+<td>6부 표지</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>6부는 1부의 두 문제에 답하며 시작한다</td>
+<td>로드맵</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>A. 기본 지식</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>기댓값은 같은 판을 무한히 반복했을 때의 평균이다</td>
+<td>확률, 기댓값, 분산 정의</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>배당에는 시장이 매긴 확률이 숨어 있다</td>
+<td>배당 <span class="math inline">o</span>의 내재확률 <span
+class="math inline">1/o</span>, 오버라운드</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>엣지에는 가격 오류형, 기술형, 구조형이 있다</td>
+<td><span class="math inline">\text{Edge} = p_{\text{내 예측}} -
+p_{\text{시장 내재}}</span> 등 세 유형</td>
+<td>72</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>베팅 시장은 퀀트의 실험실이다</td>
+<td>결과가 명확하고 피드백이 빠르다</td>
+<td>73</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>카지노 게임은 모두 하우스 엣지를 가진다</td>
+<td>게임별 하우스 엣지 표</td>
+<td>75</td>
+</tr>
+<tr class="odd">
+<td>8</td>
+<td>엣지가 있어도 많이 걸면 파산한다</td>
+<td>대수의 법칙과 파산 위험</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>9</td>
+<td>배당의 역수 합이 1보다 작으면 확정 수익이 생긴다</td>
+<td>세 마리 말 문제 해설, 순이익 41%</td>
+<td>46</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>B. 켈리 기준</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>55% 동전에는 매번 자산의 10%를 걸어야 한다</td>
+<td>동전 문제 해설, <span class="math inline">g(f) = 0.55\ln(1+f) +
+0.45\ln(1-f)</span></td>
+<td>45</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>켈리 기준은 장기 성장률을 최대로 만든다</td>
+<td><span class="math inline">f^{*} = \dfrac{bp - q}{b}</span></td>
+<td>79</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>실전에서는 켈리의 절반이나 4분의 1만 건다</td>
+<td>성장률 곡선, 하프 켈리 75%</td>
+<td>79</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>켈리는 벨 연구소에서 TV 퀴즈 조작 문제를 풀다 이 식을 얻었다</td>
+<td>Kelly(1956)와 섀넌의 정보이론 에피소드</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>켈리의 두 배를 걸면 성장률은 0이 된다</td>
+<td>과대 베팅의 비용</td>
+<td>79</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>승률을 잘못 추정하면 켈리가 위험해진다</td>
+<td>추정오차와 분수 켈리의 근거</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>켈리는 여러 자산의 포트폴리오로 확장된다</td>
+<td>연속형 켈리 <span class="math inline">f^{*} = \Sigma^{-1}(\mu -
+r)</span></td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>C. 에드워드 소프</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>17</td>
+<td>에드워드 소프는 퀀트의 아버지다</td>
+<td>생애와 경력</td>
+<td>74</td>
+</tr>
+<tr class="odd">
+<td>18</td>
+<td>블랙잭 딜러는 규칙대로만 움직인다</td>
+<td>블랙잭 기본 규칙</td>
+<td>76</td>
+</tr>
+<tr class="even">
+<td>19</td>
+<td>나온 카드를 세면 남은 카드를 알 수 있다</td>
+<td>Hi-Lo 카드카운팅</td>
+<td>77</td>
+</tr>
+<tr class="odd">
+<td>20</td>
+<td>소프는 블랙잭의 기댓값을 플러스로 바꿨다</td>
+<td>소프 이전과 이후의 기댓값</td>
+<td>78</td>
+</tr>
+<tr class="even">
+<td>21</td>
+<td>『딜러를 이겨라』는 100만 부 넘게 팔렸다</td>
+<td>책과 1961년 보스턴 글로브 기사</td>
+<td>80</td>
+</tr>
+<tr class="odd">
+<td>22</td>
+<td>소프와 섀넌은 세계 최초의 웨어러블 컴퓨터를 만들었다</td>
+<td>룰렛 예측 장치</td>
+<td>82</td>
+</tr>
+<tr class="even">
+<td>23</td>
+<td>소프의 펀드는 19년간 S&amp;P 500의 두 배 가까이 벌었다</td>
+<td>PNP 연도별 수익률, 워런트·전환사채 차익거래</td>
+<td>81</td>
+</tr>
+<tr class="odd">
+<td>24</td>
+<td>소프는 카지노에서 쓴 방법을 월가로 옮겼다</td>
+<td>『Beat the Market』(1967), 블랙-숄즈 이전의 옵션 가격 모델</td>
+<td>81</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>D. 데이터와 물리로 우연을 이기다</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>25</td>
+<td>자레키는 룰렛 휠의 흠집에서 통계적 쏠림을 찾았다</td>
+<td>1만~2만 번 스핀 기록과 120만 달러</td>
+<td>83</td>
+</tr>
+<tr class="even">
+<td>26</td>
+<td>도인 파머의 실패는 퀀트 회사로 이어졌다</td>
+<td>신발 컴퓨터, Prediction Company</td>
+<td>84</td>
+</tr>
+<tr class="odd">
+<td>27</td>
+<td>MIT 블랙잭 팀은 카드카운팅을 팀 단위로 했다</td>
+<td>스포터와 빅 플레이어 역할 분담, 영화 〈21〉</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>28</td>
+<td>성공한 베터는 모두 같은 순서로 일했다</td>
+<td>패턴 탐색 → 유의성 검증 → 반복 가능성 확인 → 베팅</td>
+<td>83</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>E. 복권과 스포츠의 차익거래</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>29</td>
+<td>라노가예츠는 경주 직전 몇 초에 수백 건을 베팅한다</td>
+<td>파리뮤추얼 리베이트, 북메이커 간 차익거래 예시</td>
+<td>85</td>
+</tr>
+<tr class="odd">
+<td>30</td>
+<td>배당 비효율은 몇 초 만에 사라진다</td>
+<td>Vlastakis 외(2009), 2006년 월드컵 사례</td>
+<td>86</td>
+</tr>
+<tr class="even">
+<td>31</td>
+<td>만델은 모든 번호 조합을 사서 복권에 14번 당첨됐다</td>
+<td>1992년 버지니아 잭팟</td>
+<td>87</td>
+</tr>
+<tr class="odd">
+<td>32</td>
+<td>롤다운 주간에는 복권 1달러의 가치가 1달러를 넘는다</td>
+<td>셀비 부부와 MIT Random Strategies</td>
+<td>88</td>
+</tr>
+<tr class="even">
+<td>33</td>
+<td>셀비 부부 이야기는 영화로 만들어졌다</td>
+<td>〈Jerry &amp; Marge Go Large〉</td>
+<td>89</td>
+</tr>
+<tr class="odd">
+<td>34</td>
+<td>2023년 텍사스 복권은 사흘 만에 99.3%가 팔렸다</td>
+<td>젤리코 팀의 2,580만 조합 매입</td>
+<td>90</td>
+</tr>
+<tr class="even">
+<td>35</td>
+<td>한국 로또는 제도 설계로 차익거래를 막았다</td>
+<td>구매 한도와 발권 방식</td>
+<td>91</td>
+</tr>
+<tr class="odd">
+<td>36</td>
+<td>컴퓨터 그룹은 원자로 시뮬레이션 방법으로 풋볼을 예측했다</td>
+<td>마이클 켄트와 승률 57~60%</td>
+<td>92</td>
+</tr>
+<tr class="even">
+<td>37</td>
+<td>빌리 월터스는 39년 중 한 시즌만 잃었다</td>
+<td>특수 상황, 날씨, 시장 변수와 분산 실행</td>
+<td>93</td>
+</tr>
+<tr class="odd">
+<td>38</td>
+<td>스타리자드는 스포츠 베팅을 투자 프로세스로 바꿨다</td>
+<td>연구원 → 퀀트 → 셀렉터 → 베팅 플레이서</td>
+<td>94</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>F. 빌 벤터</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>39</td>
+<td>빌 벤터는 경마로 10억 달러 넘게 벌었다</td>
+<td>앨런 우즈와의 파트너십, 초기 손실과 반등</td>
+<td>95</td>
+</tr>
+<tr class="even">
+<td>40</td>
+<td>잘 이기는 말이 아니라 값이 잘못 매겨진 말을 사야 한다</td>
+<td>같은 30% 승률, 다른 배당의 손익</td>
+<td>96</td>
+</tr>
+<tr class="odd">
+<td>41</td>
+<td>벤터는 1990년 대중의 배당을 기준점으로 쓰기 시작했다</td>
+<td>120개 변수 모델, 홍콩 자키클럽, <span
+class="math inline">\text{Value} = p_{\text{모델}}/p_{\text{배당}} -
+1</span></td>
+<td>97</td>
+</tr>
+<tr class="even">
+<td>42</td>
+<td>벤터의 모델은 조건부 로짓이다</td>
+<td>Benter(1994), <span class="math inline">p_i =
+\dfrac{e^{\beta^{\top}x_i}}{\sum_j e^{\beta^{\top}x_j}}</span>, 대중
+확률과의 결합</td>
+<td>97</td>
+</tr>
+<tr class="odd">
+<td>43</td>
+<td>조선의 빌벤터는 3년 반 동안 ROI 29%를 냈다</td>
+<td>경마장별 누적 손익과 누적 ROI</td>
+<td>100–101</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>G. 베팅에서 금융으로</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>44</td>
+<td>베팅과 투자는 같은 구조를 가진다</td>
+<td>엣지 추정, 베팅 크기, 실행, 검증의 대응표</td>
+<td>96</td>
+</tr>
+<tr class="even">
+<td>45</td>
+<td>대박 배당에는 늘 너무 많은 돈이 몰린다</td>
+<td>롱샷 편향(Snowberg·Wolfers 2010)과 복권형 주식</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>46</td>
+<td>베팅의 Value 공식은 주식의 기대수익 추정과 같다</td>
+<td>모델 확률과 시장 가격의 비교를 주식으로 옮기기</td>
+<td>97</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>H. Claude Code 구현</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>47</td>
+<td>실습 1: 켈리, 하프 켈리, 두 배 켈리의 자산 경로를 비교한다</td>
+<td>몬테카를로 1,000개 경로를 그리는 HTML 시뮬레이터</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>48</td>
+<td>실습 2: Hi-Lo 카운팅으로 블랙잭 엣지를 측정한다</td>
+<td>수백만 판 시뮬레이션으로 카운트별 기댓값 표 만들기</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>49</td>
+<td>실습 3: 경마 데이터로 벤터식 모델을 만든다</td>
+<td>공공데이터포털 한국마사회 경주성적으로 조건부 로짓을 추정하고 배당과
+결합</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>50</td>
+<td>6부 정리: 엣지를 찾고, 크기를 정하고, 오래 살아남는다</td>
+<td>세 문장 요약, 헨리의 퀀트대학 재생목록 소개</td>
+<td>98</td>
+</tr>
+</tbody>
+</table>
+<p>워크북 6: 기댓값과 내재확률 계산, 켈리 비율 계산(동전·말·블랙잭),
+성장률 비교표, 복권 롤다운 기댓값, 벤터 Value 계산</p>
+<hr />
+<h2 id="부.-퀀트의-미래-ai와-예측시장-7주차">7부. 퀀트의 미래: AI와
+예측시장 (7주차)</h2>
+<p>부제: AI 에이전트와 새로운 시장이 퀀트의 일을 어떻게 바꾸는가</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>슬라이드 제목</th>
+<th>담을 내용</th>
+<th>원본</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>퀀트의 미래 (표지)</td>
+<td>7부 표지</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>7부는 AI와 예측시장이라는 두 흐름을 본다</td>
+<td>로드맵</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>A. 기본 지식</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>머신러닝은 이미 오래전부터 퀀트의 도구였다</td>
+<td>18가지 전략 중 머신러닝 알파의 자리, 퀀트와 ML의 역사</td>
+<td>21</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>LLM은 다음 단어를 예측하도록 학습한 모델이다</td>
+<td>토큰, 사전학습, 지시 학습</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>에이전트는 도구를 쓰며 스스로 일을 이어 가는 LLM이다</td>
+<td>계획, 도구 호출, 결과 확인의 반복 구조</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>임베딩은 글을 숫자 벡터로 바꾼다</td>
+<td>의미가 비슷한 글이 가까이 놓이는 원리</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>금융 예측은 신호보다 잡음이 훨씬 크다</td>
+<td>낮은 신호 대 잡음비, 시장 구조 변화, 짧은 데이터</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>8</td>
+<td>머신러닝은 주식 수익 예측에서 선형 모형을 이겼다</td>
+<td>Gu·Kelly·Xiu(2020) 결과 요약</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>B. AI가 바꾸는 퀀트</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>AI가 혼자 해내는 일의 크기는 몇 달마다 두 배가 된다</td>
+<td>METR 작업 길이 그래프</td>
+<td>57</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>대형 헤지펀드는 이미 AI를 리서치에 쓴다</td>
+<td>Man Group, 발리아스니, 브리지워터, 밀레니엄</td>
+<td>58</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>Bracket22는 500만 달러짜리 팀을 에이전트 4개로 바꿨다</td>
+<td>에이전트별 역할과 비용 비교</td>
+<td>59</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>대표 1명과 AI 에이전트로 퀀트 리서치 회사를 운영한다</td>
+<td>AI 헤지펀드 구조</td>
+<td>60</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>퀀트 회사의 경쟁력은 데이터와 연산으로 옮겨 가고 있다</td>
+<td>XTX와 제인스트리트의 컴퓨팅 투자</td>
+<td>17</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>LLM은 뉴스 헤드라인으로 다음 날 수익률을 예측했다</td>
+<td>Lopez-Lira·Tang(2023) 연구</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>텍스트는 감성 점수를 거쳐 매매 신호가 된다</td>
+<td>공시와 뉴스를 수치로 바꾸는 과정</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>실적발표 콜에는 숫자에 없는 정보가 있다</td>
+<td>경영진 어조, 질의응답 회피, 공급망 언급 분석</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>17</td>
+<td>리서치 에이전트는 아이디어부터 검증까지 나눠 맡는다</td>
+<td>아이디어 → 코드 → 백테스트 → 레드팀 검증 구조</td>
+<td>59</td>
+</tr>
+<tr class="even">
+<td>18</td>
+<td>LLM은 미래 정보를 이미 알고 있을 수 있다</td>
+<td>학습 데이터 기간과 미래 정보 유출(look-ahead bias)</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>19</td>
+<td>AI는 과적합된 전략도 빠르게 대량으로 만든다</td>
+<td>다중검정 문제, 2부 39~40장의 기준을 다시 적용</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>사람에게는 문제 정의와 최종 판단이 남는다</td>
+<td>검증 설계, 리스크 결정, 책임</td>
+<td>59</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>C. AI 퀀트의 위험과 규제</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>21</td>
+<td>모두가 같은 AI를 쓰면 같은 포지션이 쌓인다</td>
+<td>AI 크라우딩과 2007년 퀀트 퀘이크의 재현 가능성</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>22</td>
+<td>가짜 사진 한 장이 미국 주가를 흔들었다</td>
+<td>2023년 5월 펜타곤 폭발 가짜 이미지 사건</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>23</td>
+<td>금융회사는 모델 위험을 따로 관리해야 한다</td>
+<td>모델 위험 관리 지침 SR 11-7의 핵심</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>24</td>
+<td>AI 규제는 아직 방향을 정하는 중이다</td>
+<td>SEC 예측 데이터 분석 규칙 제안(2023)과 철회(2025)</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>D. 예측시장</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>25</td>
+<td>예측시장은 연준 결정에도 확률을 매긴다</td>
+<td>Kalshi 12월 연준 금리 결정 시장</td>
+<td>62</td>
+</tr>
+<tr class="even">
+<td>26</td>
+<td>예측시장 계약은 사건이 일어나면 100, 아니면 0을 준다</td>
+<td>YES 62를 산 사람의 손익</td>
+<td>63</td>
+</tr>
+<tr class="odd">
+<td>27</td>
+<td>예측시장은 북메이커가 아니라 참가자가 가격을 정한다</td>
+<td>스포츠북과 예측시장 비교</td>
+<td>64</td>
+</tr>
+<tr class="even">
+<td>28</td>
+<td>예측시장은 대학 실험에서 시작됐다</td>
+<td>1988년 아이오와 전자시장과 선거 예측 성과</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>29</td>
+<td>시장 가격은 흩어진 정보를 하나로 모은다</td>
+<td>하이에크의 정보 집계 논리와 효율적 시장 가설</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>30</td>
+<td>예측시장 거래량은 스포츠 계약과 함께 폭증했다</td>
+<td>Kalshi·Polymarket 월 거래량</td>
+<td>65</td>
+</tr>
+<tr class="odd">
+<td>31</td>
+<td>Kalshi의 기업가치는 1년 반 만에 20배가 됐다</td>
+<td>거래량, 기업가치, 로빈후드 진출</td>
+<td>66</td>
+</tr>
+<tr class="even">
+<td>32</td>
+<td>Kalshi는 소송에서 이겨 선거 계약을 열었다</td>
+<td>2024년 CFTC 소송과 연방 규제 구조</td>
+<td>64</td>
+</tr>
+<tr class="odd">
+<td>33</td>
+<td>Polymarket은 제재를 받고 떠났다가 미국으로 돌아왔다</td>
+<td>2022년 CFTC 제재, 2025년 미국 재진입</td>
+<td>66</td>
+</tr>
+<tr class="even">
+<td>34</td>
+<td>예측시장 가격이 곧 확률은 아니다</td>
+<td>수수료, 위험회피, 롱샷 편향이 만드는 차이</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>35</td>
+<td>예측시장 사용자 10명 중 7명은 잃는다</td>
+<td>Polymarket 240만 명 분석, 상위 1%가 이익의 76.5%</td>
+<td>67</td>
+</tr>
+<tr class="even">
+<td>36</td>
+<td>퀀트는 예측시장에서 네 가지 방법으로 번다</td>
+<td>공정가 모델, 마켓메이킹, 차익거래, 정보 반응</td>
+<td>68</td>
+</tr>
+<tr class="odd">
+<td>37</td>
+<td>내 확률이 가격보다 높을 때만 산다</td>
+<td><span class="math inline">\text{계약당 기댓값} = 100 \times
+p_{\text{내 모델}} - \text{가격}</span>, 6부 켈리와 연결</td>
+<td>68</td>
+</tr>
+<tr class="even">
+<td>38</td>
+<td>예측시장 마켓메이커도 역선택과 싸운다</td>
+<td>경기 중 득점, 지표 발표 직후의 호가 관리</td>
+<td>40</td>
+</tr>
+<tr class="odd">
+<td>39</td>
+<td>같은 사건이 거래소마다 다른 가격에 거래된다</td>
+<td>교차거래소 차익거래와 정산 규칙 차이의 위험</td>
+<td>68</td>
+</tr>
+<tr class="even">
+<td>40</td>
+<td>SIG, Jump, DRW가 예측시장에 들어왔다</td>
+<td>진출한 퀀트 회사</td>
+<td>69</td>
+</tr>
+<tr class="odd">
+<td>41</td>
+<td>AQR은 스포츠를 아는 퀀트를 뽑는다</td>
+<td>예측시장 인재 채용 공고와 연봉</td>
+<td>70</td>
+</tr>
+<tr class="even">
+<td>42</td>
+<td>LLM 봇은 뉴스를 가장 먼저 가격에 반영한다</td>
+<td>정보 반응형 전략과 LLM의 결합</td>
+<td>68</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>E. 다음 10년</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>43</td>
+<td>예측시장은 금융상품으로 바뀌고 있다</td>
+<td>ICE의 Polymarket 투자, 증권사의 예측시장 중개</td>
+<td>66</td>
+</tr>
+<tr class="odd">
+<td>44</td>
+<td>퀀트의 다음 10년은 데이터, 연산, 에이전트가 가른다</td>
+<td>1~8부를 잇는 변화 정리</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>45</td>
+<td>MBA에게 필요한 것은 퀀트를 부릴 줄 아는 능력이다</td>
+<td>문제를 정의하고, 검증을 요구하고, 위험을 결정하는 역할</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>F. Claude Code 구현</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>46</td>
+<td>7부 구현에서는 AI 리서치와 예측시장 도구를 만든다</td>
+<td>세 실습 소개</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>47</td>
+<td>실습 1: LLM으로 뉴스 감성을 점수화하고 수익과 비교한다</td>
+<td>공시·뉴스 제목 감성 점수와 다음 날 수익률의 관계 분석</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>48</td>
+<td>실습 2: 예측시장 확률을 모아 거래소 간 차이를 찾는다</td>
+<td>Kalshi·Polymarket 공개 API로 같은 사건의 가격 비교 대시보드</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>49</td>
+<td>실습 3: 아이디어부터 레드팀까지 도는 미니 리서치 에이전트를
+만든다</td>
+<td>서브에이전트 셋이 가설, 백테스트, 반론을 나눠 맡는 구조</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>50</td>
+<td>7부 정리: AI와 새 시장도 결국 확률과 검증의 문제다</td>
+<td>세 문장 요약과 토론 질문</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<p>워크북 7: 예측시장 계약 손익, 공정가 기댓값과 켈리 비율, 교차거래소
+차익 계산, 감성 점수 회귀 결과 읽기</p>
+<hr />
+<h2 id="부.-퀀트-커리어-채용면접한국-시장-8주차">8부. 퀀트 커리어:
+채용·면접·한국 시장 (8주차)</h2>
+<p>부제: 퀀트 회사는 누구를 어떻게 뽑고, 한국에서는 왜 그 길이
+좁은가</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>슬라이드 제목</th>
+<th>담을 내용</th>
+<th>원본</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>퀀트 커리어 (표지)</td>
+<td>8부 표지</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>8부는 직무, 채용, 면접, 한국 시장 순서로 간다</td>
+<td>로드맵</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>A. 기본 지식: 퀀트 직무 지도</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>퀀트라는 이름 아래 다섯 가지 직무가 있다</td>
+<td>트레이더, 리서처, 개발자, 리스크 퀀트, 프라이싱 퀀트</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>바이사이드 퀀트와 셀사이드 퀀트는 다른 확률을 쓴다</td>
+<td>수익을 예측하는 실제 확률(P)과 가격을 매기는 위험중립 확률(Q)</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>퀀트 트레이더는 하루 종일 포지션과 위험을 본다</td>
+<td>장 전 준비, 장중 운용, 장 후 손익 분석의 하루</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>퀀트 리서처는 가설을 세우고 데이터로 기각한다</td>
+<td>아이디어, 데이터 정제, 백테스트, 동료 검토의 순환</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>퀀트 개발자는 마이크로초를 다투는 시스템을 만든다</td>
+<td>저지연 C++, 데이터 파이프라인, 연구 인프라</td>
+<td>18</td>
+</tr>
+<tr class="odd">
+<td>8</td>
+<td>직무마다 필요한 수학과 코딩의 깊이가 다르다</td>
+<td>직무별 역량 표</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>B. 채용 방식</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>글로벌 퀀트는 학벌보다 확률 감각을 본다</td>
+<td>한국 금융권과 글로벌 퀀트의 채용 비교</td>
+<td>43</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>해외 퀀트 면접은 다섯 단계를 거친다</td>
+<td>트레이더와 리서처의 면접 단계</td>
+<td>44</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>퀀트 이력서는 한 장에 성과를 숫자로 쓴다</td>
+<td>연구, 대회, 프로젝트를 숫자로 보여 주는 법</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>대회 성적이 학위만큼 중요한 신호가 됐다</td>
+<td>IMC Prosperity, 제인스트리트 월간 퍼즐, 시타델 데이터톤, Kaggle</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>인턴십이 정규직 채용의 주 통로다</td>
+<td>인턴 월급과 전환 구조</td>
+<td>16</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>보상에는 경업 금지와 가든 리브가 따라온다</td>
+<td>기본급, 보너스, 비경쟁 조항, 가든 리브</td>
+<td>15</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>제인스트리트는 전략을 들고 나간 트레이더를 고소했다</td>
+<td>2024년 제인스트리트와 밀레니엄 소송, 같은 해 합의</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>C. 온라인 시험</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>16</td>
+<td>온라인 시험은 8분에 80문항을 푼다</td>
+<td>암산 시험 형식과 예시 문항</td>
+<td>44</td>
+</tr>
+<tr class="even">
+<td>17</td>
+<td>수열과 암산에는 요령이 있다</td>
+<td>수열 유형, 분수와 퍼센트 암산 지름길</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>18</td>
+<td>코딩 테스트는 데이터를 빠르고 정확하게 다루는지 본다</td>
+<td>자주 나오는 데이터 처리 문제 유형</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>19</td>
+<td>리서처 시험은 통계 개념을 정확히 아는지 본다</td>
+<td>회귀 가정, 다중공선성, 과적합 질문</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>D. 확률 면접</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>확률 면접의 기본은 베이즈 정리다</td>
+<td><span class="math inline">P(A\mid B) = \dfrac{P(B\mid
+A)\,P(A)}{P(B)}</span></td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>21</td>
+<td>남의 “모르겠다”도 정보가 된다</td>
+<td>모자 색 문제와 추론표</td>
+<td>47</td>
+</tr>
+<tr class="even">
+<td>22</td>
+<td>다시 굴릴 기회가 있으면 기댓값이 올라간다</td>
+<td>주사위 한 번 재굴림 문제, 기댓값 4.25</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>23</td>
+<td>기댓값은 쪼개서 더하면 쉽게 풀린다</td>
+<td>기댓값의 선형성, 쿠폰 수집 문제 <span class="math inline">n
+H_n</span></td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>24</td>
+<td>진행자가 준 정보가 확률을 바꾼다</td>
+<td>몬티 홀 문제, 두 아이 문제</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>25</td>
+<td>공정한 게임에서도 자본이 작으면 먼저 파산한다</td>
+<td>도박꾼의 파산, <span class="math inline">P(\text{목표 도달}) =
+\dfrac{\text{현재 자본}}{\text{목표 자본}}</span></td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>26</td>
+<td>언제 멈출지도 확률 문제다</td>
+<td>최적 정지, 비서 문제와 <span class="math inline">1/e</span>
+규칙</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>27</td>
+<td>페르미 추정은 모르는 숫자를 논리로 좁힌다</td>
+<td>시장 규모와 거래량 추정 문제</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>28</td>
+<td>리서처 면접은 내 연구를 방어하게 한다</td>
+<td>연구 토론에서 나오는 질문과 답하는 법</td>
+<td>44</td>
+</tr>
+<tr class="odd">
+<td>29</td>
+<td>면접관은 정답보다 생각하는 과정을 본다</td>
+<td>소리 내어 풀기, 틀렸을 때 고치는 법</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>E. 트레이딩 게임</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>30</td>
+<td>호가 제출 게임은 역선택을 체험하게 한다</td>
+<td>주사위 합 시장 게임</td>
+<td>48</td>
+</tr>
+<tr class="even">
+<td>31</td>
+<td>“이 숫자에 호가를 내 보라”는 질문이 가장 자주 나온다</td>
+<td>마켓메이킹 면접 유형과 호가 폭을 정하는 논리</td>
+<td>38</td>
+</tr>
+<tr class="odd">
+<td>32</td>
+<td>제인스트리트는 Figgie로 시장 감각을 가르친다</td>
+<td>Figgie 규칙과 배우는 것</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>33</td>
+<td>SIG는 신입에게 포커를 가르친다</td>
+<td>포커로 배우는 기댓값과 베팅 크기</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>34</td>
+<td>퀀트 면접 준비에는 정해진 교재가 있다</td>
+<td>『A Practical Guide to Quantitative Finance Interviews』, 『Heard on
+the Street』, 『Fifty Challenging Problems in Probability』</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>F. 한국에서 퀀트가 어려운 이유</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>35</td>
+<td>한국 금융권은 서류와 인성 면접으로 뽑는다</td>
+<td>한국식 채용과 전공 우대</td>
+<td>43</td>
+</tr>
+<tr class="even">
+<td>36</td>
+<td>국내 상위 운용사는 모두 금융그룹 계열이다</td>
+<td>운용자산 순위 상위 10곳</td>
+<td>52</td>
+</tr>
+<tr class="odd">
+<td>37</td>
+<td>사모 운용사는 크지만 퀀트와는 거리가 멀다</td>
+<td>타임폴리오, DS, VIP 등</td>
+<td>53</td>
+</tr>
+<tr class="even">
+<td>38</td>
+<td>한국 고객은 고수익을 원하고 설명을 요구한다</td>
+<td>고객 성향 세 가지</td>
+<td>54</td>
+</tr>
+<tr class="odd">
+<td>39</td>
+<td>한국에 퀀트 프랍이 없는 이유는 네 가지다</td>
+<td>세금, 초기 자금, 인재, 규제</td>
+<td>55</td>
+</tr>
+<tr class="even">
+<td>40</td>
+<td>공매도는 1년 넘게 전면 금지됐다가 재개됐다</td>
+<td>2023년 11월 금지, 2025년 3월 재개 경과</td>
+<td>55</td>
+</tr>
+<tr class="odd">
+<td>41</td>
+<td>해외 HFT도 한국 규제의 벽에 부딪혔다</td>
+<td>2021년 시타델증권 시장질서 교란 과징금 사례</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>42</td>
+<td>거래세는 빠른 매매의 마진을 먼저 가져간다</td>
+<td>거래세와 HFT 손익 구조</td>
+<td>32</td>
+</tr>
+<tr class="odd">
+<td>43</td>
+<td>한국에도 퀀트가 노릴 비효율은 있다</td>
+<td>테마 ETF, 레버리지 ETF, 개인 수급 쏠림</td>
+<td>33–35</td>
+</tr>
+<tr class="even">
+<td>44</td>
+<td>한국 퀀트 커리어는 일터마다 다르다</td>
+<td>운용사, 증권사, 연기금, 핀테크의 퀀트 직무 지도</td>
+<td>51</td>
+</tr>
+<tr class="odd">
+<td>45</td>
+<td>한국에서 글로벌 퀀트로 가는 길은 여러 갈래다</td>
+<td>대학원, 해외 인턴, 아시아 사무소, 경력 전환 경로</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>G. Claude Code 구현</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>46</td>
+<td>8부 구현에서는 면접 연습 도구를 만든다</td>
+<td>세 실습 소개</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>47</td>
+<td>실습 1: 퀀트 면접 문제 연습 앱을 만든다</td>
+<td>8분 암산, 확률 문제 출제, 채점 기능이 있는 HTML 앱</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>48</td>
+<td>실습 2: 정보를 가진 봇과 겨루는 호가 게임을 만든다</td>
+<td>주사위 시장 게임에서 역선택 손실을 기록하는 HTML 게임</td>
+<td>48</td>
+</tr>
+<tr class="even">
+<td>49</td>
+<td>실습 3: Claude를 면접관으로 세워 모의 면접을 본다</td>
+<td>확률 문제 풀이 과정을 말로 설명하고 피드백 받기</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>50</td>
+<td>종강: 퀀트는 확률로 가격의 오류를 찾는 일이다</td>
+<td>여덟 부를 잇는 요약, Q&amp;A</td>
+<td>102</td>
+</tr>
+</tbody>
+</table>
+<p>워크북 8: 면접 확률 문제 15선 풀이(재굴림, 쿠폰 수집, 몬티 홀,
+도박꾼의 파산, 비서 문제), 모자 문제 추론표, 호가 게임 손익 계산</p>
+<hr />
+<h2 id="손계산-워크북-구성">손계산 워크북 구성</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>워크북</th>
+<th>대상</th>
+<th>분량(안)</th>
+<th>핵심 문제</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>1부</td>
+<td>12~15장</td>
+<td>샤프비율, 알파, 호가창 체결, PFOF, 성과보수</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>2부</td>
+<td>15~18장</td>
+<td>CAPM, 분위 수익, 팩터 회귀, z-점수 결합, 비용 차감</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>3부</td>
+<td>15~18장</td>
+<td>EWMA 변동성, 롤 수익, 리스크 패리티, 위험기여도, 캐리</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>4부</td>
+<td>15~18장</td>
+<td>베이시스, 페어 반감기, 컨버전·리버설, 합병 스프레드, 레버리지
+ETF</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>5부</td>
+<td>15~18장</td>
+<td>Kyle λ, 마켓메이커 손익, 예약가격, 구현 비용, 시장충격</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>6부</td>
+<td>15~18장</td>
+<td>내재확률, 켈리 비율, 성장률, 복권 기댓값, 벤터 Value</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>7부</td>
+<td>12~15장</td>
+<td>예측시장 손익, 공정가 기댓값과 켈리, 교차거래소 차익</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>8부</td>
+<td>15~18장</td>
+<td>면접 확률 문제 15선, 모자 문제, 호가 게임 손익</td>
+</tr>
+</tbody>
+</table>
+<h2 id="제작-순서">제작 순서</h2>
+<ol type="1">
+<li>주차 순서대로 본편 덱(50장)을 만들고, 같은 부의 워크북을 바로 이어서
+만든다.</li>
+<li>원본 그림과 차트는 그대로 살리고, 새로 넣는 장은 matplotlib 차트와
+SVG 도해로 시각화한다.</li>
+<li>원본 번호가 “–”인 새 장의 수치는 제작할 때 검색으로 다시
+확인한다.</li>
+<li>Claude Code 실습 프롬프트는 “어디(입력 창) → 입력 → 출력 → 확인”
+형식으로 쓴다.</li>
+</ol>
+</body>
+</html>

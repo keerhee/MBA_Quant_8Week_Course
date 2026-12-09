@@ -1,0 +1,6 @@
+# Deliverables only: PDF, Markdown, curriculum HTML
+*.pptx
+_build_EN/
+03_해설노트/_build_deck/
+PC_Check_Notes.md
+.DS_Store
