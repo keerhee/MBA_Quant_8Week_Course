@@ -17,7 +17,7 @@ Eight parts of 50 slides each (400 slides), one part per week, rebuilt from Henr
 | 4 | Arbitrage and Event-Driven Strategies | [PDF](01_주차덱/Week4_Arbitrage_Event_Driven.pdf) | [PDF](01_주차덱_EN/Week4_Arbitrage_Event_Driven_EN.pdf) |
 | 5 | Market Making, HFT and Order Execution | [PDF](01_주차덱/Week5_Market_Making_HFT_Execution.pdf) | [PDF](01_주차덱_EN/Week5_Market_Making_HFT_Execution_EN.pdf) |
 | 6 | Understanding Quant Through Betting | [PDF](01_주차덱/Week6_Betting_and_Quant.pdf) | [PDF](01_주차덱_EN/Week6_Betting_and_Quant_EN.pdf) |
-| 7 | The Future of Quant: AI and Prediction Markets | [PDF](01_주차덱/Week7_AI_and_Prediction_Markets.pdf) | [PDF](01_주차덱_EN/Week7_AI_and_Prediction_Markets_EN.pdf) |
+| 7 | The Future of Quant: AI and Prediction Markets | [PDF](01_주차덱/Week7_AI_and_Prediction_Markets.pdf) · [Extended, 52 slides](01_%EC%A3%BC%EC%B0%A8%EB%8D%B1/Week7_AI_and_Prediction_Markets_%ED%99%95%EC%9E%A5%ED%8C%90.pdf) | [PDF](01_주차덱_EN/Week7_AI_and_Prediction_Markets_EN.pdf) · [Extended, 52 slides](01_%EC%A3%BC%EC%B0%A8%EB%8D%B1_EN/Week7_AI_and_Prediction_Markets_EN_%ED%99%95%EC%9E%A5%ED%8C%90.pdf) |
 | 8 | Quant Careers: Hiring, Interviews and the Korean Market | [PDF](01_주차덱/Week8_Quant_Career.pdf) | [PDF](01_주차덱_EN/Week8_Quant_Career_EN.pdf) |
 
 ## Other materials
